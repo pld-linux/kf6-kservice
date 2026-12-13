@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeframever	6.32
+%define		kdeframever	6.33
 %define		qtver		5.15.2
 %define		kfname		kservice
 
 Summary:	Plugin framework for desktop services
 Name:		kf6-%{kfname}
-Version:	6.32.0
+Version:	6.33.0
 Release:	1
 License:	LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/frameworks/%{kdeframever}/%{kfname}-%{version}.tar.xz
-# Source0-md5:	bf9372293bf9bd3670d3abf7793932c8
+# Source0-md5:	f21eb1559837f4d3e33539bb5bc16419
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Concurrent-devel >= %{qtver}
 BuildRequires:	Qt6Core-devel >= %{qtver}
@@ -107,6 +107,7 @@ rm -rf $RPM_BUILD_ROOT
 %{_datadir}/qlogging-categories6/kservice.categories
 %{_datadir}/qlogging-categories6/kservice.renamecategories
 %attr(755,root,root) %{_bindir}/kbuildsycoca6
+%{_mandir}/ar/man8/kbuildsycoca6.8*
 %{_mandir}/ca/man8/kbuildsycoca6.8*
 %{_mandir}/ca@valencia/man8/kbuildsycoca6.8*
 %{_mandir}/de/man8/kbuildsycoca6.8*
